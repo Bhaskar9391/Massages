@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <head> 
+        <div>
+            <div>Bhaskar</div>
+            
+        </div>
+    </head>
+    <h1>Hello</h1>
+    {% for records in records %}
+        <h2>{{records.username}}</h2>
+        <button type="submit"><a href="{% url "getrecords" records.id %}">Display</a></button>
+        <button type="submit"><a href="#">delete</a></button>
+         
+    
+    {% endfor %}
+</body>
+</html>
